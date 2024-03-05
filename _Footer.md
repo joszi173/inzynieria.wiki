@@ -3,7 +3,7 @@
 * Agata Marcinkowska
 * Dominika Sipak
 __________________
-##Rodzaj aplikacji: gra mobilna (android)
+## Rodzaj aplikacji: gra mobilna (android)
 Typ gry: Tamagochi
 Technologie: Android Studio (Java, **Kotlin**), C++?
 Tytuł: ?
