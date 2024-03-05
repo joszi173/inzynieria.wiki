@@ -1,40 +1,44 @@
-Osoby w grupie:
+## Osoby w grupie:
 * Maria Adamiec
 * Agata Marcinkowska
 * Dominika Sipak
 __________________
-Rodzaj aplikacji: gra mobilna (android)
+##Rodzaj aplikacji: gra mobilna (android)
 Typ gry: Tamagochi
 Technologie: Android Studio (Java, **Kotlin**), C++?
 Tytuł: ?
 __________________
-Plan działania:
+##Plan działania:
 
+### Pierwszy sektor
 - Człowieczek
 - 1 potrzeba (głód)
 - interakcja (karmienie)
 - item (orzeszek)
 - zapis danych (baza danych? pliki na urządzeniu?)
 
--2 potrzeba (higiena)
+### Drugi sektor
+- 2 potrzeba (higiena)
 - interakcja (mycie)
 - item (mydło, prysznic?)
 
+### Trzeci sektor
 - 3 potrzeba (zmęczenie)
 - interakcja (spanie)
 - item (lampa)
 
+### Czwarty sektor
 - 4 potrzeba (zabawa)
 - interakcja (głaskanie)
 - minigierki: floppy bird, wyścigówka, memory, łapanie jedzenia
 - item (szafa, customizacja postaci - oczy, kolor, włosy, ubranie)
-- shop
+- shop (do kupienia jedzenie - ziemniak, jabłko, banan, pomarańcza)
 
 
-Inne pomysły:
+##Inne pomysły:
 działanie w tle
 otwarty świat
-- poziom szczęścia (liczony ze stanu potrzeb+jakieś bonusy?)
+- poziom szczęścia (liczony ze stanu potrzeb + jakieś bonusy?)
 
 potrzeby
     stan/pasek potrzeb
@@ -57,7 +61,7 @@ minigierki
     kompletowanie zamowienia*
 
 sklep
-    produkty: żel do mycia, jedzenie, outfity
+    produkty: mydło, jedzenie, outfity
 
 achievementy
     zagłodziłeś peta na śmierć
