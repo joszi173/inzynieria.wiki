@@ -4,11 +4,11 @@
 * Dominika Sipak
 
 ## Rodzaj aplikacji: gra mobilna (android)
-Typ gry: Tamagochi
-Technologie: Android Studio (Java, **Kotlin**), C++?
-Tytuł: ?
+* Typ gry: Tamagochi
+* Technologie: Android Studio (Java, **Kotlin**), C++?
+* Tytuł: ?
 
-##Plan działania:
+## Plan działania:
 ### Pierwszy sektor
 - Człowieczek
 - 1 potrzeba (głód)
