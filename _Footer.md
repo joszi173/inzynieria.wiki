@@ -20,6 +20,7 @@
 - 2 potrzeba (higiena)
 - interakcja (mycie)
 - item (mydło, prysznic?)
+- przejście między pokojami (strzałki, sweep)
 
 ### Trzeci sektor
 - 3 potrzeba (zmęczenie)
