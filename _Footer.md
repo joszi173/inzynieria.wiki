@@ -2,14 +2,13 @@
 * Maria Adamiec
 * Agata Marcinkowska
 * Dominika Sipak
-__________________
+
 ## Rodzaj aplikacji: gra mobilna (android)
 Typ gry: Tamagochi
 Technologie: Android Studio (Java, **Kotlin**), C++?
 Tytuł: ?
-__________________
-##Plan działania:
 
+##Plan działania:
 ### Pierwszy sektor
 - Człowieczek
 - 1 potrzeba (głód)
