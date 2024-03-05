@@ -34,7 +34,7 @@
 - shop (do kupienia jedzenie - ziemniak, jabłko, banan, pomarańcza)
 
 
-##Inne pomysły:
+## Inne pomysły:
 działanie w tle
 otwarty świat
 - poziom szczęścia (liczony ze stanu potrzeb + jakieś bonusy?)
