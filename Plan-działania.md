@@ -1,14 +1,14 @@
-    1. Tworzenie człowieczka 
+    1. Baza danych -SQLite
+    2. Tworzenie człowieczka 
         ◦ Ogólny model
         ◦ Zmiana wyglądu
-        ◦ Nadanie imienia
-    2. Głód (pasek)
+        ◦ Nadanie imienia (zapis)
+    3. Głód (pasek)
         ◦ Pasek potrzeby
         ◦ Zmniejsza się z czasem
         ◦ Powiadomienie
-    3. Karmienie
-    4. Orzeszek (wywoływanie metody zaspokajanie głodu)
-    5. Baza danych
+    4. Karmienie
+    5. Orzeszek (wywoływanie metody zaspokajanie głodu)
     6. Higiena
     7. Mycie
     8. Mydło
