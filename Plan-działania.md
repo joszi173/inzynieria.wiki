@@ -6,6 +6,8 @@ Tydzień  19.03-25.03:
 * powiadomienie (o niskim pasku potrzeby) - D
 * posprzątać połączenie z bazą danych - A
 
+***
+
 1. Baza danych -SQLite
     2. Tworzenie człowieczka 
         ◦ Ogólny model
