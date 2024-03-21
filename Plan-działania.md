@@ -1,4 +1,12 @@
-    1. Baza danych -SQLite
+Tydzień  19.03-25.03:
+interakcja (karmienie) - A
+orzeszek - D
+potrzeba (głód) - M
+pasek potrzeby - M
+powiadomienie (o niskim pasku potrzeby) - D
+posprzątać połączenie z bazą danych - A
+
+1. Baza danych -SQLite
     2. Tworzenie człowieczka 
         ◦ Ogólny model
         ◦ Zmiana wyglądu
