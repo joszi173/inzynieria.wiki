@@ -8,6 +8,12 @@ Tydzień  19.03-25.03:
 
 ***
 
+Tydzień 26.03-8.04:
+* uporządkowanie, ogarnięcie żeby działało
+* klasa abstrakcyjna item, podklasa jedzenie
+* zapis do bazy stanu potrzeby
+* UI
+
 1. Baza danych -SQLite
     2. Tworzenie człowieczka 
         ◦ Ogólny model
