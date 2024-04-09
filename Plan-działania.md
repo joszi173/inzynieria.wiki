@@ -14,6 +14,10 @@ Tydzień 26.03-8.04:
 * zapis do bazy stanu potrzeby
 * UI
 
+***
+
+Tydzień 09.04-15.04:
+
 1. Baza danych -SQLite
     2. Tworzenie człowieczka 
         ◦ Ogólny model
