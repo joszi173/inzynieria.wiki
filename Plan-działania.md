@@ -17,6 +17,14 @@ Tydzień 26.03-8.04:
 ***
 
 Tydzień 09.04-15.04:
+* work manager - M
+* zapisywanie osobnych rzeczy do bazy - A
+* połączenie interakcji itemu do potrzeby (w work manager, karmienie działa, dodanie wartosci) - D
+* wyświetlanie paska (problem zbiorowy)
+* ikona aplikacji
+* pierwszy raz w aplikacji -> wpisanie imienia do bazy (+ trzy modele człowieczka do wyboru)
+* karmienie resetuje głodnienie
+* powiadomienie jeśli pasek głodu niski - D
 
 1. Baza danych -SQLite
     2. Tworzenie człowieczka 
